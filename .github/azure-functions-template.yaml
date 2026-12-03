@@ -1,0 +1,12 @@
+# This descriptor drives template package creation in the packaging pipeline.
+schemaVersion: 1
+
+identity: Azure.Functions.Templates.SimpleAgentTypeScript
+description: Create a TypeScript Azure Functions app that hosts a simple agent, with Bicep infrastructure for deployment using azd.
+
+projects:
+  - name: Azure Functions Simple Agent (TypeScript)
+    shortName: simple-agent-typescript
+    root: .
+    stack: node
+    language: "TypeScript"
